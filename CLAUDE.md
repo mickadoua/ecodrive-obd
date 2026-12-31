@@ -5,7 +5,7 @@ Working rules for anyone contributing to this repository on behalf of the mainta
 ## Repository
 
 - `app/`: the Android app (Kotlin, Android SDK 36, target API 36). Builds with JDK 17 or later; the bytecode targets Java 17.
-- `site/`: the presentation page (French and English). Anything merged into `main` under `site/` is published to GitHub Pages by `.github/workflows/pages.yml`.
+- `site/`: the privacy policy (French and English), which Google Play links to and must stay at its address, and a redirect to the website, https://ecodrive.dm-consulting.tech. Anything merged into `main` under `site/` is published to GitHub Pages by `.github/workflows/pages.yml`.
 - `docs/`: Play Store material and screenshots.
 
 Everything in this repository is in English: commit messages, pull request titles and descriptions, code comments, README. No secrets, tokens, private URLs or host names in the repository or in pull requests.

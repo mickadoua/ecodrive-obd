@@ -2,7 +2,9 @@
 
 Android app that measures a car's fuel consumption in real time through a Bluetooth OBD-II module (ELM327), and scores eco-driving **while accounting for road gradient**.
 
-[Website](https://mickadoua.github.io/ecodrive-obd/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/ecodrive-obd) · [Apache-2.0](LICENSE)
+[Website](https://ecodrive.dm-consulting.tech/en/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/ecodrive-obd) · [Apache-2.0](LICENSE)
+
+[![The EcoDrive website: a small island you drive through as you scroll](docs/website.jpg)](https://ecodrive.dm-consulting.tech/en/)
 
 <p>
   <img src="docs/screenshots/direct.jpg" width="24%" alt="Live dashboard" />

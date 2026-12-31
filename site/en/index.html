@@ -3,15 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- The English home page is now the main page with ?lang=en. This old
-     address only redirects; en/privacy/ stays served here. -->
-<title>EcoDrive OBD</title>
-<link rel="canonical" href="https://mickadoua.github.io/ecodrive-obd/?lang=en">
-<meta http-equiv="refresh" content="0; url=../?lang=en">
-<meta name="robots" content="noindex, follow">
-<script>location.replace("../?lang=en");</script>
+<title>EcoDrive</title>
+<!-- The website has moved. This page stays so that links already shared keep working. -->
+<link rel="canonical" href="https://ecodrive.dm-consulting.tech/en/">
+<script>
+var q = new URLSearchParams(location.search).get("lang") || "en";
+location.replace("https://ecodrive.dm-consulting.tech/" + (/^fr/i.test(q) ? "" : "en/"));
+</script>
+<meta http-equiv="refresh" content="1; url=https://ecodrive.dm-consulting.tech/en/">
+<link rel="icon" href="../logo.png" type="image/png">
+<style>body{font:18px/1.6 system-ui,sans-serif;margin:20vh auto;max-width:32em;padding:0 24px}</style>
 </head>
 <body>
-<p><a href="../?lang=en">EcoDrive OBD: open the home page</a></p>
+<p>The EcoDrive website has moved: <a href="https://ecodrive.dm-consulting.tech/en/">ecodrive.dm-consulting.tech/en</a>.</p>
+<p lang="fr">Le site de EcoDrive a changé d'adresse : <a href="https://ecodrive.dm-consulting.tech/">ecodrive.dm-consulting.tech</a>.</p>
 </body>
 </html>
